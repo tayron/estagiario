@@ -1,11 +1,11 @@
 # Estagiario
-Programa que permite utilizar chatGPT 3 para gerar comandos shellscript e já executa-lo logo em seguida na sua máquina.
+Programa que permite utilizar chatGPT 3 para gerar comandos shellscript e já executá-lo logo em seguida na sua máquina.
 
 # CUIDADO!!!!
-Qualquer coisa que pedir para ser executado, irá executar sem perdir confirmação!!!
+Qualquer coisa que pedir para ser executado, irá executar sem pedir confirmação!!!
 Utilize por sua conta e risco!!!!
 ## Configuração
-Crie uma variavel de ambiente com sua chat do chatGPT chamada ```API_KEY_CHAT_GPT```
+Crie uma variável de ambiente com sua chave da OpenAI (ChatGPT) chamada ```API_KEY_CHAT_GPT```
 Para gerar sua chave acesse [https://platform.openai.com/account/api-keys](https://platform.openai.com/account/api-keys)
 
 ### Exemplo de criação para linux:
@@ -13,7 +13,7 @@ Abra o arquivo ```.bashrc```:
 ```sh
 sudo vim ~/.bashrc
 ```
-Adicione a variàvel com sua chave no final do arquivo
+Adicione a variável com sua chave no final do arquivo
 ```sh
 export API_KEY_CHAT_GPT=sua-chave-aqui
 ```
